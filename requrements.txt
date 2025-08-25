@@ -1,0 +1,10 @@
+requests
+bs4
+pandas
+selenium
+webdriver-manager
+tqdm
+numpy
+matplotlib
+scipy
+scikit-learn
